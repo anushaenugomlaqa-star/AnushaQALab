@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AnushaQALab</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h2>Welcome to AnushaQALab</h2>
+
+    <form onsubmit="event.preventDefault(); login()">
+    <input
+            type="text"
+            placeholder="Enter Username"
+            id="username"
+        >
+
+        <div class="password-box">
+    <input
+        type="password"
+        placeholder="Enter Password"
+        id="password"
+    >
+    <button
+        type="button"
+        class="toggle-btn"
+        onclick="togglePassword()"
+    >Show</button>
+        </div>
+
+<button type="submit" id="loginBtn">Login</button>
+      
+    <p class="forgot-password">
+    <a href="#" onclick="forgotPassword(event)">Forgot Password?</a>
+    </p>
+    </form>
+<div id="customPopup" class="popup">
+    <div class="popup-content">
+        <h3 id="popupTitle">Message</h3>
+        <p id="popupMessage"></p>
+        <button type="button" onclick="closePopup()">OK</button>
+    </div>
+</div>
+  </div>
+<script src="script.js"></script>
+</body>
+</html>
