@@ -50,30 +50,58 @@ Prepared by: Bug Free with Anusha
 
 QA Testing Screenshots
 
+The following screenshots demonstrate the manual functional testing performed on the AnushaQALab Login Application.
+
 1. Login Page
+
+Displays the login page with username and password fields.
 
 "Login Page" (screenshots/screenshots/Screenshot_20261215_123243.jpg)
 
 2. Successful Login
 
+Verifies that the application displays a success message when valid credentials are entered.
+
 "Successful Login" (screenshots/screenshots/Screenshot_20261215_123337.jpg)
 
 3. Invalid Credentials
+
+Verifies that the application displays an appropriate error message for invalid login credentials.
 
 "Invalid Credentials" (screenshots/screenshots/Screenshot_20261215_123344.jpg)
 
 4. Empty Field Validation
 
+Verifies that the application displays a validation message when both username and password fields are empty.
+
 "Empty Field Validation" (screenshots/screenshots/Screenshot_20261215_123354.jpg)
 
 5. Username Validation
+
+Verifies that the application displays a validation message when the username is entered but the password is empty.
 
 "Username Validation" (screenshots/screenshots/Screenshot_20261215_123408.jpg)
 
 6. Password Validation
 
+Verifies that the application displays a validation message when the password is entered but the username is empty.
+
 "Password Validation" (screenshots/screenshots/Screenshot_20261215_123416.jpg)
 
 7. Forgot Password
 
+Verifies the informational message displayed when the Forgot Password option is selected.
+
 "Forgot Password" (screenshots/screenshots/Screenshot_20261215_123510.jpg)
+
+---
+
+Testing Summary
+
+- Total Test Scenarios: 7
+- Test Type: Manual Functional Testing
+- Execution Status: All 7 scenarios passed
+- Project: AnushaQALab
+- Prepared by: Bug Free with Anusha
+
+Quality Beyond Testing..
