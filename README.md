@@ -46,3 +46,34 @@ Project Purpose
 This project demonstrates basic web development, manual functional testing, GitHub version control and GitHub Pages deployment.
 
 Prepared by: Bug Free with Anusha
+
+
+QA Testing Screenshots
+
+1. Login Page
+
+"Login Page" (screenshots/screenshots/Screenshot_20261215_123243.jpg)
+
+2. Successful Login
+
+"Successful Login" (screenshots/screenshots/Screenshot_20261215_123337.jpg)
+
+3. Invalid Credentials
+
+"Invalid Credentials" (screenshots/screenshots/Screenshot_20261215_123344.jpg)
+
+4. Empty Field Validation
+
+"Empty Field Validation" (screenshots/screenshots/Screenshot_20261215_123354.jpg)
+
+5. Username Validation
+
+"Username Validation" (screenshots/screenshots/Screenshot_20261215_123408.jpg)
+
+6. Password Validation
+
+"Password Validation" (screenshots/screenshots/Screenshot_20261215_123416.jpg)
+
+7. Forgot Password
+
+"Forgot Password" (screenshots/screenshots/Screenshot_20261215_123510.jpg)
