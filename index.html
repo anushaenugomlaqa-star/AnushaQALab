@@ -37,14 +37,280 @@
     <a href="#" onclick="forgotPassword(event)">Forgot Password?</a>
     </p>
     </form>
-<div id="customPopup" class="popup">
-    <div class="popup-content">
-        <h3 id="popupTitle">Message</h3>
-        <p id="popupMessage"></p>
-        <button type="button" onclick="closePopup()">OK</button>
-    </div>
-</div>
+
   </div>
+  <div id="customPopup" class="popup">
+    <div class="popup-content">
+
+        <h3 id="popupTitle">Message</h3>
+
+        <p id="popupMessage"></p>
+
+        <div id="popupActions">
+            <button type="button" onclick="closePopup()">OK</button>
+        </div>
+
+    </div>
+  </div>
+<!-- QA DASHBOARD -->
+<div id="dashboard" style="display: none;">
+
+    <header class="dashboard-header">
+        <h1>AnushaQALab</h1>
+        <p>Quality Beyond Testing..</p>
+        <h2>QA Quality Dashboard</h2>
+        <p>Welcome, Admin!</p>
+    </header>
+
+    <section class="dashboard-cards">
+
+        <div class="dashboard-card">
+            <h3>Total Test Cases</h3>
+            <p>9</p>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>Passed</h3>
+            <p>9</p>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>Failed</h3>
+            <p>0</p>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>Pass Rate</h3>
+            <p>100%</p>
+        </div>
+
+    </section>
+
+    <section class="dashboard-section">
+        <h3>Project Overview</h3>
+        <p>Project: Sample Login Application</p>
+        <p>Testing Type: Manual Functional Testing</p>
+        <p>Execution Status: Completed</p>
+    </section>
+  <!-- QA QUALITY RADAR -->
+<section class="dashboard-section">
+    <h3>QA Quality Radar</h3>
+
+    <div class="quality-radar">
+
+        <div class="quality-score">
+            <div class="score-circle">
+                <span>100%</span>
+                <small>Quality Score</small>
+            </div>
+        </div>
+
+        <div class="quality-details">
+            <div class="quality-item">
+                <span>Test Pass Rate</span>
+                <strong>100%</strong>
+            </div>
+
+            <div class="quality-item">
+                <span>Failed Test Cases</span>
+                <strong>0</strong>
+            </div>
+
+            <div class="quality-item">
+                <span>Execution Status</span>
+                <strong class="status-completed">Completed</strong>
+            </div>
+        </div>
+
+    </div>
+</section>
+<!-- TEST EXECUTION SUMMARY -->
+<section class="dashboard-section">
+    <h3>Test Execution Summary</h3>
+
+    <div class="execution-summary">
+
+        <div class="execution-info">
+            <span>Total Test Cases</span>
+            <strong>9</strong>
+        </div>
+
+        <div class="execution-info">
+            <span>Passed</span>
+            <strong class="passed">9</strong>
+        </div>
+
+        <div class="execution-info">
+            <span>Failed</span>
+            <strong class="failed">0</strong>
+        </div>
+
+        <div class="execution-info">
+            <span>Not Executed</span>
+            <strong>0</strong>
+        </div>
+
+    </div>
+
+    <h4 class="progress-heading">Execution Progress</h4>
+
+    <div class="progress-bar">
+        <div class="progress-fill">
+            100%
+        </div>
+    </div>
+
+</section>
+  <!-- BUG REPORTS OVERVIEW -->
+<section class="dashboard-section">
+    <h3>Bug Reports Overview</h3>
+
+    <div class="bug-summary">
+
+        <div class="bug-card">
+            <span>Total Bugs</span>
+            <strong>0</strong>
+        </div>
+
+        <div class="bug-card critical">
+            <span>Critical</span>
+            <strong>0</strong>
+        </div>
+
+        <div class="bug-card high">
+            <span>High</span>
+            <strong>0</strong>
+        </div>
+
+        <div class="bug-card medium">
+            <span>Medium</span>
+            <strong>0</strong>
+        </div>
+
+        <div class="bug-card low">
+            <span>Low</span>
+            <strong>0</strong>
+        </div>
+
+    </div>
+
+    <div class="bug-status">
+        <p>Open Bugs: <strong>0</strong></p>
+        <p>Closed Bugs: <strong>0</strong></p>
+    </div>
+
+    <p class="bug-note">
+        No defects recorded in this sample project.
+    </p>
+
+</section>
+    <!-- TESTING MODULES -->
+<section class="dashboard-section">
+    <h3>Testing Modules</h3>
+
+    <div class="module-grid">
+
+      <div class="module-card" onclick="openTestCaseModule()" style="cursor: pointer;">
+            <span class="module-icon">📋</span>
+            <h4>Test Case Management</h4>
+            <p>Create, organize and manage test cases.</p>
+        </div>
+
+        <div class="module-card">
+            <span class="module-icon">🐞</span>
+            <h4>Bug Reports</h4>
+            <p>Track defects, severity and status.</p>
+        </div>
+
+        <div class="module-card">
+            <span class="module-icon">🧪</span>
+            <h4>Test Execution</h4>
+            <p>Monitor test results and execution progress.</p>
+        </div>
+
+        <div class="module-card">
+            <span class="module-icon">📊</span>
+            <h4>Reports & Analytics</h4>
+            <p>View testing reports and quality metrics.</p>
+        </div>
+
+    </div>
+</section>
+
+    <button type="button" onclick="logout()">Logout</button>
+
+</div>
+<!-- TEST CASE MANAGEMENT SCREEN -->
+<div id="testCaseModule" style="display: none;">
+
+    <header class="dashboard-header">
+        <h1>AnushaQALab</h1>
+        <p>Quality Beyond Testing..</p>
+        <h2>Test Case Management</h2>
+        <p>Create and manage your test cases.</p>
+    </header>
+
+    <section class="dashboard-section">
+
+        <h3>Add New Test Case</h3>
+
+        <input
+            type="text"
+            id="testCaseId"
+            placeholder="Enter Test Case ID (Example: TC010)"
+        >
+
+        <input
+            type="text"
+            id="testCaseTitle"
+            placeholder="Enter Test Case Title"
+        >
+
+        <textarea
+            id="testCaseDescription"
+            placeholder="Enter Test Case Description"
+        ></textarea>
+
+        <select id="testCaseStatus">
+            <option value="Not Executed">Not Executed</option>
+            <option value="Pass">Pass</option>
+            <option value="Fail">Fail</option>
+        </select>
+
+        <button type="button" onclick="addTestCase()">
+            Save Test Case
+        </button>
+
+    </section>
+
+    <section class="dashboard-section">
+        <h3>Test Case Records</h3>
+
+        <div id="testCaseList">
+            No test cases added yet.
+        </div>
+    </section>
+<div id="deleteConfirmBox" style="display:none; background:#111c32; padding:20px; border-radius:10px; margin:15px 0; border:1px solid #dc3545;">
+
+    <h3>Confirm Deletion</h3>
+
+    <p>Are you sure you want to delete this test case?</p>
+
+    <button type="button" onclick="confirmDeleteTestCase()" style="background:#dc3545;">
+        Yes, Delete
+    </button>
+
+    <button type="button" onclick="cancelDeleteTestCase()" style="background:#40516c;">
+        Cancel
+    </button>
+
+</div>
+    <button type="button" onclick="backToDashboard()">
+        Back to Dashboard
+    </button>
+
+</div>
+  
 <script src="script.js"></script>
 </body>
 </html>

@@ -5,23 +5,38 @@
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background: #080f1f;
-    color: white;
-    min-height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+
+font-family: Arial, sans-serif;
+
+background: #080f1f;
+
+color: white;
+
+min-height: 100vh;
+
+display: flex;
+
+justify-content: center;
+
+align-items: center;
+
 }
 
 .container {
-    width: 90%;
-    max-width: 400px;
-    background: #111c32;
-    padding: 35px 25px;
-    border-radius: 15px;
-    text-align: center;
-    border: 1px solid #263b5c;
+
+width: 90%;
+
+max-width: 400px;
+
+background: #111c32;
+
+padding: 35px 25px;
+
+border-radius: 15px;
+
+text-align: center;
+
+border: 1px solid #263b5c;
 }
 
 h1 {
@@ -168,4 +183,487 @@ form > button {
     padding: 10px 30px;
     border-radius: 8px;
     font-size: 16px;
+}
+/* DASHBOARD MAIN LAYOUT */
+
+#dashboard {
+    width: 94%;
+    max-width: 1200px;
+    margin: 20px auto;
+    padding-bottom: 30px;
+}
+
+/* DASHBOARD HEADER */
+
+.dashboard-header {
+    background: linear-gradient(135deg, #142b4c, #0d1b30);
+    border: 1px solid #263b5c;
+    border-radius: 14px;
+    padding: 25px;
+    margin-bottom: 25px;
+}
+
+.dashboard-header h1 {
+    color: #4da3ff;
+    font-size: 27px;
+}
+
+.dashboard-header h2 {
+    font-size: 22px;
+    margin: 25px 0 10px;
+}
+
+.dashboard-header p {
+    color: #b7c8df;
+    margin-top: 8px;
+}
+
+/* METRIC CARDS */
+
+.dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.dashboard-card {
+    background: #111c32;
+    border: 1px solid #263b5c;
+    border-radius: 12px;
+    padding: 20px 12px;
+    text-align: center;
+}
+
+.dashboard-card h3 {
+    color: #b7c8df;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.dashboard-card p {
+    color: #4da3ff;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* DASHBOARD SECTIONS */
+
+.dashboard-section {
+    background: #111c32;
+    border: 1px solid #263b5c;
+    border-radius: 12px;
+    padding: 22px;
+    margin-bottom: 20px;
+}
+
+.dashboard-section h3 {
+    color: #4da3ff;
+    font-size: 19px;
+    margin-bottom: 18px;
+}
+
+.dashboard-section p {
+    color: #d4deed;
+    font-size: 14px;
+    margin-bottom: 13px;
+    line-height: 1.5;
+}
+
+/* LOGOUT BUTTON */
+
+#dashboard > button {
+    width: auto;
+    min-width: 120px;
+    background: #d94343;
+    padding: 12px 25px;
+}
+
+#dashboard > button:hover {
+    background: #b92e2e;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (min-width: 700px) {
+    .dashboard-cards {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+/* TESTING MODULE CARDS */
+
+.module-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.module-card {
+    background: #080f1f;
+    border: 1px solid #263b5c;
+    border-radius: 12px;
+    padding: 18px 12px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.module-card:hover {
+    border-color: #4da3ff;
+    transform: translateY(-3px);
+}
+
+.module-icon {
+    font-size: 28px;
+    display: block;
+    margin-bottom: 12px;
+}
+
+.module-card h4 {
+    color: #4da3ff;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.module-card p {
+    color: #b7c8df;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+@media (min-width: 700px) {
+    .module-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+/* QA QUALITY RADAR */
+
+.quality-radar {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 25px;
+    align-items: center;
+    padding: 15px 0;
+}
+
+.quality-score {
+    display: flex;
+    justify-content: center;
+}
+
+.score-circle {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 9px solid #1677e8;
+    background: #080f1f;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 18px rgba(22, 119, 232, 0.25);
+}
+
+.score-circle span {
+    color: #4da3ff;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.score-circle small {
+    color: #b7c8df;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.quality-details {
+    display: grid;
+    gap: 12px;
+}
+
+.quality-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 14px;
+    background: #080f1f;
+    border: 1px solid #263b5c;
+    border-radius: 8px;
+    font-size: 13px;
+}
+
+.quality-item span {
+    color: #b7c8df;
+}
+
+.quality-item strong {
+    color: #4da3ff;
+}
+
+.quality-item .status-completed {
+    color: #4caf50;
+}
+
+@media (min-width: 700px) {
+    .quality-radar {
+        grid-template-columns: 1fr 2fr;
+    }
+}
+/* TEST EXECUTION SUMMARY */
+
+.execution-summary {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.execution-info {
+    background: #080f1f;
+    border: 1px solid #263b5c;
+    border-radius: 10px;
+    padding: 16px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.execution-info span {
+    color: #b7c8df;
+    font-size: 13px;
+}
+
+.execution-info strong {
+    color: #4da3ff;
+    font-size: 23px;
+}
+
+.execution-info .passed {
+    color: #4caf50;
+}
+
+.execution-info .failed {
+    color: #f44336;
+}
+
+.progress-heading {
+    color: #b7c8df;
+    font-size: 14px;
+    margin: 20px 0 12px;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 25px;
+    background: #263b5c;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    width: 100%;
+    height: 100%;
+    background: #168b55;
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+}
+
+@media (min-width: 700px) {
+    .execution-summary {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+/* BUG REPORTS OVERVIEW */
+
+.bug-summary {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.bug-card {
+    background: #080f1f;
+    border: 1px solid #263b5c;
+    border-radius: 10px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.bug-card span {
+    color: #b7c8df;
+    font-size: 13px;
+}
+
+.bug-card strong {
+    color: #4da3ff;
+    font-size: 23px;
+}
+
+.bug-card.critical strong {
+    color: #ff4d4d;
+}
+
+.bug-card.high strong {
+    color: #ff8c42;
+}
+
+.bug-card.medium strong {
+    color: #ffc857;
+}
+
+.bug-card.low strong {
+    color: #4caf50;
+}
+
+.bug-status {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    background: #080f1f;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.bug-status p {
+    color: #b7c8df;
+    font-size: 13px;
+    margin: 0;
+}
+
+.bug-status strong {
+    color: #4da3ff;
+}
+
+.bug-note {
+    color: #9aabc2;
+    font-size: 12px;
+    margin-top: 15px;
+}
+
+@media (min-width: 700px) {
+    .bug-summary {
+        grid-template-columns: repeat(5, 1fr);
+    }
+}
+/* TEST CASE MANAGEMENT SCREEN */
+
+#testCaseModule {
+    width: 94%;
+    max-width: 900px;
+    margin: 20px auto;
+    padding-bottom: 30px;
+}
+
+#testCaseModule textarea,
+#testCaseModule select {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 15px;
+    border: 1px solid #40516c;
+    border-radius: 8px;
+    background: #080f1f;
+    color: white;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+}
+
+#testCaseModule textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+#testCaseModule select {
+    cursor: pointer;
+}
+
+#testCaseModule button {
+    margin-bottom: 12px;
+}
+
+#testCaseModule #testCaseList {
+    color: #b7c8df;
+    font-size: 14px;
+    line-height: 1.6;
+}
+/* DELETE CONFIRMATION BOX */
+
+#deleteConfirmBox {
+    background: #111c32;
+    border: 1px solid #40516c;
+    border-radius: 12px;
+    padding: 22px;
+    margin: 20px 0;
+    text-align: center;
+}
+
+#deleteConfirmBox h3 {
+    color: #ffffff;
+    margin-bottom: 12px;
+}
+
+#deleteConfirmBox p {
+    color: #b7c8df;
+    margin-bottom: 18px;
+}
+
+#deleteConfirmBox button {
+    width: 100%;
+    margin-bottom: 10px;
+    font-size: 15px;
+    border-radius: 8px;
+}
+
+#deleteConfirmBox button:first-of-type {
+    background: #dc3545;
+}
+
+#deleteConfirmBox button:last-of-type {
+    background: #40516c;
+}
+/* PROFESSIONAL DELETE POPUP BUTTONS */
+
+#popupActions {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 22px;
+    flex-wrap: nowrap;
+}
+
+#popupActions button {
+    flex: 1;
+    width: 50%;
+    min-width: 0;
+    padding: 12px 8px;
+    margin: 0;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+#popupActions .delete-confirm-btn {
+    background: #C0392B;
+    color: #ffffff;
+    border: 1px solid #C0392B;
+}
+
+#popupActions .delete-cancel-btn {
+    background: #1677E8;
+    color: #ffffff;
+    border: 1px solid #1677E8;
+}
+
+#popupActions button:active {
+    opacity: 0.85;
 }
