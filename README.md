@@ -80,7 +80,7 @@ Verifies that the application displays a validation message when both username a
 
 Verifies that the application displays a validation message when the username is entered but the password is empty.
 
-"Username Validation" (screenshots/screenshots/Screenshot_20261215_123408.jpg)
+![Username Validation](screenshots/screenshots/Screenshot_20261215_123408.jpg)
 
 6. Password Validation
 
