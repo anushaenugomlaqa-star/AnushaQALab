@@ -1,7 +1,8 @@
 ## QA Testing Screenshots
 
 ### 1. Login Page
-![Login Page](screenshots/Screenshot_20261215_123243.jpg)
+![Login Page]
+(Screenshot_20261215_123243.jpg)
 
 ### 2. Successful Login
 ![Successful Login](screenshots/Screenshot_20261215_123337.jpg)
