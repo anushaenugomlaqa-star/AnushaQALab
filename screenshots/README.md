@@ -2,10 +2,10 @@
 
 ### 1. Login Page
 ![Login Page]
-(Screenshot_20261215_123243.jpg)
+_(Screenshot_20261215_123243.jpg)
 
 ### 2. Successful Login
-![Successful Login](screenshots/Screenshot_20261215_123337.jpg)
+![Successful Login](/Screenshot_20261215_123337.jpg)
 
 ### 3. Invalid Credentials
 ![Invalid Credentials](screenshots/Screenshot_20261215_123344.jpg)
