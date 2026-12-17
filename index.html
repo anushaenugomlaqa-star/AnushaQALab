@@ -62,29 +62,31 @@
         <p>Welcome, Admin!</p>
     </header>
 
-    <section class="dashboard-cards">
 
-        <div class="dashboard-card">
-            <h3>Total Test Cases</h3>
-            <p>9</p>
-        </div>
+<section class="dashboard-cards">
 
-        <div class="dashboard-card">
-            <h3>Passed</h3>
-            <p>9</p>
-        </div>
+    <div class="dashboard-card">
+        <h3>Total Test Cases</h3>
+        <p id="dashTotalCases">0</p>
+    </div>
 
-        <div class="dashboard-card">
-            <h3>Failed</h3>
-            <p>0</p>
-        </div>
+    <div class="dashboard-card">
+        <h3>Passed</h3>
+        <p id="dashPassed">0</p>
+    </div>
 
-        <div class="dashboard-card">
-            <h3>Pass Rate</h3>
-            <p>100%</p>
-        </div>
+    <div class="dashboard-card">
+        <h3>Failed</h3>
+        <p id="dashFailed">0</p>
+    </div>
 
-    </section>
+    <div class="dashboard-card">
+        <h3>Pass Rate</h3>
+        <p id="dashPassRate">0%</p>
+    </div>
+
+</section>
+
 
     <section class="dashboard-section">
         <h3>Project Overview</h3>
@@ -93,14 +95,15 @@
         <p>Execution Status: Completed</p>
     </section>
   <!-- QA QUALITY RADAR -->
+
+<!-- QA QUALITY RADAR -->
 <section class="dashboard-section">
     <h3>QA Quality Radar</h3>
 
     <div class="quality-radar">
-
         <div class="quality-score">
             <div class="score-circle">
-                <span>100%</span>
+                <span id="radarScore">0%</span>
                 <small>Quality Score</small>
             </div>
         </div>
@@ -108,22 +111,24 @@
         <div class="quality-details">
             <div class="quality-item">
                 <span>Test Pass Rate</span>
-                <strong>100%</strong>
+                <strong id="radarPassRate">0%</strong>
             </div>
 
             <div class="quality-item">
                 <span>Failed Test Cases</span>
-                <strong>0</strong>
+                <strong id="radarFailed">0</strong>
             </div>
 
             <div class="quality-item">
                 <span>Execution Status</span>
-                <strong class="status-completed">Completed</strong>
+                <strong id="radarStatus">Not Started</strong>
             </div>
         </div>
-
     </div>
 </section>
+
+<!-- TEST EXECUTION SUMMARY -->
+
 <!-- TEST EXECUTION SUMMARY -->
 <section class="dashboard-section">
     <h3>Test Execution Summary</h3>
@@ -132,22 +137,22 @@
 
         <div class="execution-info">
             <span>Total Test Cases</span>
-            <strong>9</strong>
+            <strong id="execTotal">0</strong>
         </div>
 
         <div class="execution-info">
             <span>Passed</span>
-            <strong class="passed">9</strong>
+            <strong class="passed" id="execPassed">0</strong>
         </div>
 
         <div class="execution-info">
             <span>Failed</span>
-            <strong class="failed">0</strong>
+            <strong class="failed" id="execFailed">0</strong>
         </div>
 
         <div class="execution-info">
             <span>Not Executed</span>
-            <strong>0</strong>
+            <strong id="execPending">0</strong>
         </div>
 
     </div>
@@ -155,55 +160,57 @@
     <h4 class="progress-heading">Execution Progress</h4>
 
     <div class="progress-bar">
-        <div class="progress-fill">
-            100%
+        <div class="progress-fill" id="execProgress">
+            0%
         </div>
     </div>
 
 </section>
+
   <!-- BUG REPORTS OVERVIEW -->
+
+<!-- BUG REPORTS OVERVIEW -->
 <section class="dashboard-section">
     <h3>Bug Reports Overview</h3>
 
     <div class="bug-summary">
-
         <div class="bug-card">
             <span>Total Bugs</span>
-            <strong>0</strong>
+            <strong id="dashTotalBugs">0</strong>
         </div>
 
         <div class="bug-card critical">
             <span>Critical</span>
-            <strong>0</strong>
+            <strong id="dashCritical">0</strong>
         </div>
 
         <div class="bug-card high">
             <span>High</span>
-            <strong>0</strong>
+            <strong id="dashHigh">0</strong>
         </div>
 
         <div class="bug-card medium">
             <span>Medium</span>
-            <strong>0</strong>
+            <strong id="dashMedium">0</strong>
         </div>
 
         <div class="bug-card low">
             <span>Low</span>
-            <strong>0</strong>
+            <strong id="dashLow">0</strong>
         </div>
-
     </div>
 
     <div class="bug-status">
-        <p>Open Bugs: <strong>0</strong></p>
-        <p>Closed Bugs: <strong>0</strong></p>
+        <p>Open Bugs: <strong id="dashOpenBugs">0</strong></p>
+        <p>Closed Bugs: <strong id="dashClosedBugs">0</strong></p>
     </div>
 
-    <p class="bug-note">
+    <p class="bug-note" id="dashBugNote">
         No defects recorded in this sample project.
     </p>
-
 </section>
+
+  
     <!-- TESTING MODULES -->
 <section class="dashboard-section">
     <h3>Testing Modules</h3>
@@ -216,23 +223,25 @@
             <p>Create, organize and manage test cases.</p>
         </div>
 
-        <div class="module-card">
-            <span class="module-icon">🐞</span>
-            <h4>Bug Reports</h4>
-            <p>Track defects, severity and status.</p>
+    <div class="module-card" onclick="openBugReportModule()" style="cursor: pointer;">
+    <span class="module-icon">🐞</span>
+    <h4>Bug Reports</h4>
+    <p>Track defects, severity and status.</p>
         </div>
 
-        <div class="module-card">
-            <span class="module-icon">🧪</span>
-            <h4>Test Execution</h4>
-            <p>Monitor test results and execution progress.</p>
+    <div class="module-card" onclick="openTestExecutionModule()" style="cursor: pointer;">
+    <span class="module-icon">🧪</span>
+    <h4>Test Execution</h4>
+    <p>Monitor test results and execution progress.</p>
         </div>
 
-        <div class="module-card">
-            <span class="module-icon">📊</span>
-            <h4>Reports & Analytics</h4>
-            <p>View testing reports and quality metrics.</p>
-        </div>
+    
+<div class="module-card" onclick="openReportsModule()" style="cursor: pointer;">
+    <span class="module-icon">📊</span>
+    <h4>Reports & Analytics</h4>
+    <p>View testing reports and quality metrics.</p>
+</div>
+
 
     </div>
 </section>
@@ -244,8 +253,6 @@
 <div id="testCaseModule" style="display: none;">
 
     <header class="dashboard-header">
-        <h1>AnushaQALab</h1>
-        <p>Quality Beyond Testing..</p>
         <h2>Test Case Management</h2>
         <p>Create and manage your test cases.</p>
     </header>
@@ -305,12 +312,146 @@
     </button>
 
 </div>
-    <button type="button" onclick="backToDashboard()">
+    <button type="button"  class="print-hide" onclick="backToDashboard()">
+        Back to Dashboard
+    </button>
+
+</div>
+  <!-- BUG REPORT MANAGEMENT SCREEN -->
+<div id="bugReportModule" style="display: none;">
+
+    <header class="dashboard-header">
+        <h2>Bug Reports</h2>
+        <p>Create and manage defect reports.</p>
+    </header>
+
+    <section class="dashboard-section">
+
+        <h3>Report New Bug</h3>
+
+        <input type="text" id="bugId"
+            placeholder="Enter Bug ID (Example: BUG001)">
+
+        <input type="text" id="bugTitle"
+            placeholder="Enter Bug Title">
+
+        <textarea id="bugDescription"
+            placeholder="Describe the defect"></textarea>
+
+        <input type="text" id="bugSteps"
+            placeholder="Steps to Reproduce">
+
+        <select id="bugSeverity">
+            <option value="">Select Severity</option>
+            <option value="Critical">Critical</option>
+            <option value="High">High</option>
+            <option value="Medium">Medium</option>
+            <option value="Low">Low</option>
+        </select>
+
+        <select id="bugStatus">
+            <option value="Open">Open</option>
+            <option value="In Progress">In Progress</option>
+            <option value="Closed">Closed</option>
+        </select>
+
+        <button type="button" onclick="addBugReport()">
+            Save Bug Report
+        </button>
+
+    </section>
+
+    <section class="dashboard-section">
+        <h3>Bug Report Records</h3>
+
+        <div id="bugReportList">
+            No bug reports added yet.
+        </div>
+    </section>
+
+    <button type="button"   class="print-hide" onclick="backToDashboard()">
+        Back to Dashboard
+    </button>
+
+</div>
+  <!-- TEST EXECUTION SCREEN -->
+<div id="testExecutionModule" style="display: none;">
+
+    <header class="dashboard-header">
+        
+        <h2>Test Execution</h2>
+        <p>Execute test cases and track results.</p>
+    </header>
+
+    <section class="dashboard-section">
+        <h3>Test Execution Records</h3>
+
+        <div id="testExecutionList">
+            No test cases available for execution.
+        </div>
+    </section>
+
+    <button type="button"  class="print-hide" onclick="backToDashboard()">
         Back to Dashboard
     </button>
 
 </div>
   
+<!-- REPORTS & ANALYTICS SCREEN -->
+
+<div id="reportsModule" style="display: none;">
+
+    <header class="dashboard-header">
+        <h2>Reports & Analytics</h2>
+    <button type="button" onclick="downloadPDFReport()" class="pdf-export-btn">
+    Download PDF Report
+    </button>
+        <p>View testing reports and quality metrics.</p>
+    </header>
+
+    <section class="dashboard-section">
+        <h3>Testing Summary</h3>
+        <div id="reportsSummary">
+            Loading testing metrics...
+        </div>
+    </section>
+
+    <section class="dashboard-section">
+        <h3>Execution Results</h3>
+        <div id="reportsExecution">
+            Loading execution results...
+        </div>
+    </section>
+
+    <section class="dashboard-section">
+        <h3>Bug Reports Summary</h3>
+        <div id="reportsBugs">
+            Loading bug metrics...
+        </div>
+    </section>
+
+  <section class="dashboard-section">
+    <h3>Testing Health Status</h3>
+    <div id="testingHealthStatus">
+        Calculating testing health...
+    </div>
+  </section>
+  
+<section class="dashboard-section">
+    <h3>QA Recommendations</h3>
+    <div id="qaRecommendations">
+        Generating recommendations...
+    </div>
+</section>
+
+  
+    <button type="button" class="print-hide" onclick="backToDashboard()">
+        Back to Dashboard
+    </button>
+
+</div>
+
+
 <script src="script.js"></script>
 </body>
 </html>
