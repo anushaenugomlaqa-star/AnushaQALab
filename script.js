@@ -891,7 +891,6 @@ card.append(
 
 list.appendChild(card);
 
-        list.appendChild(card);
     });
 }
 // 9. BACK TO DASHBOARD
